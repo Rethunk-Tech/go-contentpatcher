@@ -6,11 +6,6 @@ profile: which packs collide, which pack wins each collision, and which packs no
 applications that present those findings to a player. It imports no application package: its dependencies are the
 standard library and the small `Rethunk-Tech` libraries named in `go.mod`, never a consumer's model of a profile.
 
-## Gate
-
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH.
-
 ## Shape
 
 - **`Analyze` is the only entry point that reads a profile.** Everything else is either a helper `Analyze` calls or a
