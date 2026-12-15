@@ -6,6 +6,8 @@ Notable changes to `go-contentpatcher`. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-15
+
 ### Changed
 
 - Updated dependencies (go-lenientjson v0.2.1, go-safefs v0.10.1, go-tilemask v0.1.3).
