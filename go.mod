@@ -11,10 +11,10 @@ tool (
 )
 
 require (
-	github.com/Rethunk-Tech/go-lenientjson v0.2.0
-	github.com/Rethunk-Tech/go-safefs v0.10.0
+	github.com/Rethunk-Tech/go-lenientjson v0.2.1
+	github.com/Rethunk-Tech/go-safefs v0.10.1
 	github.com/Rethunk-Tech/go-smapi v0.3.3
-	github.com/Rethunk-Tech/go-tilemask v0.1.2
+	github.com/Rethunk-Tech/go-tilemask v0.1.3
 )
 
 require (
