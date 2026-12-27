@@ -41,7 +41,7 @@ require (
 	github.com/OpenPeeDeeP/depguard/v2 v2.3.0 // indirect
 	github.com/Rethunk-Tech/go-desktopenv v0.9.4 // indirect
 	github.com/Rethunk-Tech/go-github v0.3.2 // indirect
-	github.com/Rethunk-Tech/go-httpkit v0.3.3 // indirect
+	github.com/Rethunk-Tech/go-httpkit v0.3.4 // indirect
 	github.com/Rethunk-Tech/go-semverish v0.3.2 // indirect
 	github.com/alecthomas/chroma/v2 v2.27.0 // indirect
 	github.com/alecthomas/go-check-sumtype v0.5.1-0.20260828200218-ae6904d28606 // indirect
